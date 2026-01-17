@@ -560,7 +560,8 @@ footer {
 /* New Gallery Section Styles */
 .gallery-section {
     padding: 100px 70px;
-    background-color: #f9f9f9; /* Light background for the section */
+    background-color: #f9f9f9;
+    /* Light background for the section */
     text-align: center;
 }
 
@@ -588,7 +589,8 @@ footer {
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     gap: 30px;
     max-width: 1200px;
-    margin: 0 auto 50px auto; /* Add margin below the grid before the button */
+    margin: 0 auto 50px auto;
+    /* Add margin below the grid before the button */
 }
 
 .gallery-item {
@@ -597,13 +599,15 @@ footer {
     border-radius: 10px;
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
     cursor: pointer;
-    height: 250px; /* Fixed height for gallery items */
+    height: 250px;
+    /* Fixed height for gallery items */
 }
 
 .gallery-item img {
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Cover the area without distortion */
+    object-fit: cover;
+    /* Cover the area without distortion */
     transition: transform 0.5s ease;
 }
 
@@ -613,16 +617,19 @@ footer {
 
 .see-more-container {
     text-align: center;
-    margin-top: 30px; /* Space above the button */
+    margin-top: 30px;
+    /* Space above the button */
 }
 
 .see-more-button {
     display: inline-block;
     padding: 15px 35px;
-    background: linear-gradient(to right, #2196f3, #ff4081); /* Gradient background */
+    background: linear-gradient(to right, #2196f3, #ff4081);
+    /* Gradient background */
     color: white;
     border: none;
-    border-radius: 50px; /* Pill-shaped button */
+    border-radius: 50px;
+    /* Pill-shaped button */
     font-family: 'Poppins', sans-serif;
     font-weight: 700;
     font-size: 1.1rem;
@@ -637,6 +644,52 @@ footer {
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
     filter: brightness(1.1);
 }
+
+/* See More Card Styles */
+.see-more-card {
+    background: linear-gradient(135deg, #2196f3, #ff4081);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+.see-more-card a {
+    text-decoration: none;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.see-more-content {
+    color: white;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.see-more-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    filter: brightness(1.1);
+}
+
+.arrow-right {
+    border: solid white;
+    border-width: 0 4px 4px 0;
+    display: inline-block;
+    padding: 6px;
+    transform: rotate(-45deg);
+    margin-top: 5px;
+}
+
 
 @media (max-width: 768px) {
     .gallery-section {
@@ -655,4 +708,5 @@ footer {
         padding: 12px 25px;
         font-size: 1rem;
     }
+
 }
